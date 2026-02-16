@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: demo
+  datasource:
+    url: jdbc:postgresql://${PGSQL_SERVICE_HOST}:${PGSQL_SERVICE_PORT}/database
+    username: postgres
+    password: postgres
+    driverClassName: org.postgresql.Driver
