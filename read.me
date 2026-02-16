@@ -1,0 +1,170 @@
+# 🏭 Cloud Factory – 30 Min Daily Roadmap
+
+Cel: budowa gry + nauka architektury + Kubernetes
+Czas pracy: 20–30 minut dziennie
+Zasada: 1 małe zadanie = 1 dzień = 1 ✔
+
+---
+
+# 🔹 ETAP 1 – Fundament (2 tygodnie)
+
+## Dzień 1
+- [ ] Utworzenie repozytorium
+- [ ] Konfiguracja Spring Boot 3 + Java 21
+
+## Dzień 2
+- [ ] Konfiguracja Postgres (docker-compose)
+- [ ] Podłączenie bazy do aplikacji
+
+## Dzień 3
+- [ ] Dodanie Flyway
+- [ ] Pierwsza migracja
+
+## Dzień 4
+- [ ] Utworzenie encji Player
+- [ ] Repozytorium JPA
+
+## Dzień 5
+- [ ] Encja Factory
+- [ ] Relacja Player → Factory
+
+## Dzień 6
+- [ ] Encja Building
+- [ ] Enum BuildingType
+
+## Dzień 7
+- [ ] Encja Inventory
+- [ ] Podstawowe testy
+
+---
+
+# 🔹 ETAP 2 – Produkcja (2 tygodnie)
+
+## Dzień 8
+- [ ] Dodanie Mine (kopalni)
+- [ ] Prosty Scheduled tick co 5 sekund
+
+## Dzień 9
+- [ ] Logika zwiększania surowca
+- [ ] Aktualizacja Inventory
+
+## Dzień 10
+- [ ] Endpoint GET /factory/state
+
+## Dzień 11
+- [ ] Start frontendu (React + Vite)
+- [ ] Wyświetlanie zasobów
+
+## Dzień 12
+- [ ] Dodanie Smeltera
+- [ ] Recipe: Ore → Ingot
+
+## Dzień 13
+- [ ] Sprawdzenie warunku wejścia
+- [ ] Produkcja wyższego surowca
+
+## Dzień 14
+- [ ] State Pattern dla maszyny (IDLE/WORKING)
+
+---
+
+# 🔹 ETAP 3 – Wzorce i eventy (2 tygodnie)
+
+## Dzień 15
+- [ ] Factory Pattern – tworzenie budynków
+
+## Dzień 16
+- [ ] Strategy Pattern – różne tryby produkcji
+
+## Dzień 17
+- [ ] Wprowadzenie eventu ResourceProducedEvent
+
+## Dzień 18
+- [ ] Observer – reagowanie na event
+
+## Dzień 19
+- [ ] Log zdarzeń do bazy
+
+## Dzień 20
+- [ ] Refaktor: oddzielenie logiki domenowej
+
+---
+
+# 🔹 ETAP 4 – Docker (1 tydzień)
+
+## Dzień 21
+- [ ] Dockerfile backend
+
+## Dzień 22
+- [ ] Dockerfile frontend
+
+## Dzień 23
+- [ ] docker-compose full stack
+
+## Dzień 24
+- [ ] Zmienne środowiskowe
+
+## Dzień 25
+- [ ] Healthcheck
+
+---
+
+# 🔹 ETAP 5 – Kubernetes (2 tygodnie)
+
+## Dzień 26
+- [ ] Instalacja Minikube / Kind
+
+## Dzień 27
+- [ ] Deployment backend
+
+## Dzień 28
+- [ ] Service + Ingress
+
+## Dzień 29
+- [ ] ConfigMap + Secret
+
+## Dzień 30
+- [ ] Liveness + Readiness
+
+## Dzień 31
+- [ ] Resource limits
+
+## Dzień 32
+- [ ] Horizontal Pod Autoscaler
+
+---
+
+# 🔹 ETAP 6 – Monitoring (opcjonalnie)
+
+- [ ] Prometheus
+- [ ] Grafana dashboard
+- [ ] Custom metric production_per_second
+
+---
+
+# 🧠 Zasady projektu
+
+- Nie przekraczać 30 minut.
+- Jeśli coś zajmuje dłużej → podzielić na 2 dni.
+- Każdy etap kończyć commitem.
+- Po każdym tygodniu zrobić mały refaktor.
+
+---
+
+# 🎯 Cel końcowy
+
+✔ działająca gra
+✔ wzorce projektowe
+✔ docker
+✔ kubernetes
+✔ autoscaling
+✔ monitoring
+✔ projekt do CV
+
+---
+
+# 🚀 Po ukończeniu
+
+- Diagram architektury
+- Opis decyzji architektonicznych (ADR)
+- Case study na LinkedIn
